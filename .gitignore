@@ -1,0 +1,18 @@
+# macOS system file
+.DS_Store
+
+# IDE configuration files
+.idea/
+.gradle/
+.devcontainer/
+.husky/
+
+# Directories and files you want to ignore
+Documents/
+In-shop Clothes Retrieval Benchmark/
+MernAUTH/
+Translator/
+UNI/
+Visual Studio Code.app/
+documents visa
+
