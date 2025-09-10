@@ -1,0 +1,16 @@
+{
+  "name": "news-aggregation-service",
+  "version": "1.0.0",
+  "description": "News aggregation microservice for News MVP",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "deploy": "zip -r news-aggregation-service.zip . && aws lambda update-function-code --function-name news-aggregation-service --zip-file fileb://news-aggregation-service.zip"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1490.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}

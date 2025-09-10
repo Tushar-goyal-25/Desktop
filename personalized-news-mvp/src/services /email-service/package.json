@@ -1,0 +1,16 @@
+{
+  "name": "email-service",
+  "version": "1.0.0",
+  "description": "Email delivery microservice for News MVP",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "deploy": "zip -r email-service.zip . && aws lambda update-function-code --function-name email-service --zip-file fileb://email-service.zip"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1490.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
