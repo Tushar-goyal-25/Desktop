@@ -1,5 +1,7 @@
 # 📰 News MVP - Personalized Daily Digest Platform
 
+http://news-mvp-frontend-tushar.s3-website.eu-west-2.amazonaws.com
+
 A serverless microservices platform that delivers personalized daily news digests to students based on their interests in crypto, AI, tech, fintech, startups, and more.
 
 ## 🎯 **Overview**
